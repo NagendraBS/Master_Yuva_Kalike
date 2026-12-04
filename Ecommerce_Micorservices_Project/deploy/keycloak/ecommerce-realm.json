@@ -1,0 +1,71 @@
+{
+  "realm": "ecommerce",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "roles": {
+    "realm": [
+      {"name": "ADMIN"},
+      {"name": "CUSTOMER"}
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "ecommerce-cli",
+      "name": "Local e-commerce API client",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "fullScopeAllowed": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "redirectUris": ["http://localhost:18080/callback"],
+      "attributes": { "pkce.code.challenge.method": "S256" },
+      "defaultClientScopes": ["profile", "email", "roles"],
+      "protocolMappers": [
+        {
+          "name": "ecommerce-api audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "config": {
+            "included.custom.audience": "ecommerce-api",
+            "access.token.claim": "true",
+            "id.token.claim": "false"
+          }
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "username": "alice",
+      "firstName": "Alice",
+      "lastName": "Customer",
+      "email": "alice@example.test",
+      "emailVerified": true,
+      "enabled": true,
+      "realmRoles": ["CUSTOMER"],
+      "credentials": [{"type": "password", "value": "demo-password", "temporary": false}]
+    },
+    {
+      "username": "bob",
+      "firstName": "Bob",
+      "lastName": "Customer",
+      "email": "bob@example.test",
+      "emailVerified": true,
+      "enabled": true,
+      "realmRoles": ["CUSTOMER"],
+      "credentials": [{"type": "password", "value": "demo-password", "temporary": false}]
+    },
+    {
+      "username": "admin",
+      "firstName": "Store",
+      "lastName": "Admin",
+      "email": "admin@example.test",
+      "emailVerified": true,
+      "enabled": true,
+      "realmRoles": ["ADMIN"],
+      "credentials": [{"type": "password", "value": "demo-password", "temporary": false}]
+    }
+  ]
+}

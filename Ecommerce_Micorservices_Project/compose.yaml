@@ -1,0 +1,184 @@
+name: ecommerce
+
+x-cloud-environment: &cloud-environment
+  EUREKA_ENABLED: 'true'
+  EUREKA_URL: http://discovery-server:8761/eureka/
+  CONFIG_ENABLED: 'true'
+  CONFIG_URL: http://config-server:8888
+  SPRING_CONFIG_IMPORT: configserver:http://config-server:8888
+  MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: 'true'
+
+x-jwt-environment: &jwt-environment
+  JWT_ISSUER_URI: http://localhost:8088/realms/ecommerce
+  JWT_JWK_SET_URI: http://keycloak:8080/realms/ecommerce/protocol/openid-connect/certs
+
+x-checkout-environment: &checkout-environment
+  SPRING_RABBITMQ_HOST: rabbitmq
+  SPRING_RABBITMQ_USERNAME: ecommerce
+  SPRING_RABBITMQ_PASSWORD: ecommerce-local
+
+x-checkout-dependencies: &checkout-dependencies
+  postgres:
+    condition: service_healthy
+  rabbitmq:
+    condition: service_healthy
+  discovery-server:
+    condition: service_healthy
+  config-server:
+    condition: service_healthy
+
+x-app-healthcheck: &app-healthcheck
+  interval: 5s
+  timeout: 3s
+  retries: 20
+  start_period: 30s
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres-local
+      CATALOG_DB_PASSWORD: catalog-local
+      ORDERS_DB_PASSWORD: orders-local
+      PAYMENTS_DB_PASSWORD: payments-local
+      KEYCLOAK_DB_PASSWORD: keycloak-local
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./deploy/postgres/init.sql:/docker-entrypoint-initdb.d/01-ecommerce.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -h localhost -U postgres -d postgres']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  rabbitmq:
+    image: rabbitmq:4.1-management-alpine
+    hostname: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: ecommerce
+      RABBITMQ_DEFAULT_PASS: ecommerce-local
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: [CMD, rabbitmq-diagnostics, -q, check_port_connectivity]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.2
+    command: [start-dev, --import-realm, '--hostname=http://localhost:8088']
+    ports: ['127.0.0.1:8088:8080']
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: bootstrap-admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: bootstrap-local
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: keycloak-local
+      KC_HEALTH_ENABLED: 'true'
+    volumes:
+      - ./deploy/keycloak/ecommerce-realm.json:/opt/keycloak/data/import/ecommerce-realm.json:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  discovery-server:
+    image: ecommerce/discovery-server:local
+    build:
+      context: .
+      args:
+        MODULE: discovery-server
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8761/actuator/health]
+
+  config-server:
+    image: ecommerce/config-server:local
+    build:
+      context: .
+      args:
+        MODULE: config-server
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8888/actuator/health]
+
+  catalog-service:
+    image: ecommerce/catalog-service:local
+    build:
+      context: .
+      args:
+        MODULE: catalog-service
+    environment:
+      <<: [*cloud-environment, *jwt-environment, *checkout-environment]
+      DB_URL: jdbc:postgresql://postgres:5432/catalog
+      DB_USER: catalog
+      DB_PASSWORD: catalog-local
+    depends_on: *checkout-dependencies
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8081/actuator/health/readiness]
+
+  orders-service:
+    image: ecommerce/orders-service:local
+    build:
+      context: .
+      args:
+        MODULE: orders-service
+    environment:
+      <<: [*cloud-environment, *jwt-environment, *checkout-environment]
+      DB_URL: jdbc:postgresql://postgres:5432/orders
+      DB_USER: orders
+      DB_PASSWORD: orders-local
+    depends_on: *checkout-dependencies
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8082/actuator/health/readiness]
+
+  payments-service:
+    image: ecommerce/payments-service:local
+    build:
+      context: .
+      args:
+        MODULE: payments-service
+    environment:
+      <<: [*cloud-environment, *checkout-environment]
+      DB_URL: jdbc:postgresql://postgres:5432/payments
+      DB_USER: payments
+      DB_PASSWORD: payments-local
+    depends_on: *checkout-dependencies
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8083/actuator/health/readiness]
+
+  api-gateway:
+    image: ecommerce/api-gateway:local
+    build:
+      context: .
+      args:
+        MODULE: api-gateway
+    ports: ['127.0.0.1:8080:8080']
+    environment:
+      <<: [*cloud-environment, *jwt-environment]
+      SPRING_PROFILES_ACTIVE: compose
+      CATALOG_URI: lb://catalog-service
+      ORDERS_URI: lb://orders-service
+    depends_on:
+      catalog-service:
+        condition: service_healthy
+      orders-service:
+        condition: service_healthy
+    healthcheck:
+      <<: *app-healthcheck
+      test: [CMD, curl, -fsS, http://localhost:8080/actuator/health/readiness]
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [observability]
+    ports: ['127.0.0.1:9090:9090']
+    volumes:
+      - ./deploy/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+
+volumes:
+  postgres-data:
+  rabbitmq-data:

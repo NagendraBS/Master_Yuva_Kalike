@@ -1,0 +1,33 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: ecommerce
+resources:
+  - kubernetes/namespace.yml
+  - kubernetes/infrastructure.yml
+  - kubernetes/apps.yml
+configMapGenerator:
+  - name: postgres-init
+    files:
+      - 01-ecommerce.sql=postgres/init.sql
+  - name: keycloak-realm
+    files:
+      - keycloak/ecommerce-realm.json
+  - name: app-environment
+    literals:
+      - EUREKA_ENABLED=false
+      - CONFIG_ENABLED=false
+      - SPRING_RABBITMQ_HOST=rabbitmq
+      - SPRING_RABBITMQ_USERNAME=ecommerce
+      - JWT_ISSUER_URI=http://localhost:8088/realms/ecommerce
+      - JWT_JWK_SET_URI=http://keycloak:8080/realms/ecommerce/protocol/openid-connect/certs
+      - MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED=true
+secretGenerator:
+  - name: local-credentials
+    literals:
+      - postgres-password=postgres-local
+      - catalog-db-password=catalog-local
+      - orders-db-password=orders-local
+      - payments-db-password=payments-local
+      - keycloak-db-password=keycloak-local
+      - keycloak-bootstrap-password=bootstrap-local
+      - rabbitmq-password=ecommerce-local

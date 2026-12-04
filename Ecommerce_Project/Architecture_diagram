@@ -1,0 +1,458 @@
+<svg width="1128.4574" height="552.0102" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <clipPath id="clipPath1">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath2">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath3">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath4">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath5">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath6">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath7">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath8">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath9">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath10">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath11">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath12">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath13">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath14">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+        <clipPath id="clipPath15">
+            <path fill="#000000" stroke="none" d="M 0 0 L 11.5 0 L 11.5 14 L 0 14 Z"/>
+        </clipPath>
+    </defs>
+    <g>
+        <path fill="#191a1c" stroke="none" d="M 0 0 L 1128.4574 0 L 1128.4574 552.0102 L 0 552.0102 Z"/>
+        <g>
+            <g>
+                <g/>
+                <g>
+                    <path id="merman-L_Client_Identity_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 196.97894 4" d="M 160 42.258 L 177.038 40.299 C 194.07599 38.339 228.152 34.419 261.562 32.46 C 294.972 30.499998 327.714 30.499998 344.086 30.499998 L 360.457 30.499998"/>
+                    <g>
+                        <g clip-path="url(#clipPath1)" transform="matrix(0.9130435 0 0 0.9130435 349.957 24.108696)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Client_Gateway_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 230.89009 4" d="M 157.681 73.5 L 175.106 78.821 C 192.53 84.142 227.38 94.784 263.415 109.85 C 299.45 124.91501 336.67 144.405 355.281 154.15 L 373.891 163.894"/>
+                    <g>
+                        <g clip-path="url(#clipPath2)" transform="matrix(0.8088757 0.42351925 -0.42351925 0.8088757 367.5536 153.36139)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Gateway_Catalog_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 83.5545 4" d="M 486.225 165.75 L 495.43 159.113 C 504.63602 152.475 523.047 139.2 535.752 132.563 C 548.457 125.926 555.457 125.926 558.957 125.926 L 562.457 125.926"/>
+                    <g>
+                        <g clip-path="url(#clipPath3)" transform="matrix(0.9130435 0 0 0.9130435 551.957 119.53469)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Gateway_Orders_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 72.27819 4" d="M 493.54095 231.75 L 501.527 236.71498 C 509.513 241.67899 525.485 251.608 536.971 256.573 C 548.457 261.537 555.457 261.537 558.957 261.537 L 562.457 261.537"/>
+                    <g>
+                        <g clip-path="url(#clipPath4)" transform="matrix(0.9130435 0 0 0.9130435 551.957 255.14568)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Catalog_CatalogDB_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 249.2694 4" d="M 718.457 105.98 L 739.2911 100.513 C 760.124 95.045 801.791 84.111 843.45703 78.643 C 885.1241 73.176 926.791 73.176 947.624 73.176 L 968.4569 73.176"/>
+                    <g>
+                        <g clip-path="url(#clipPath5)" transform="matrix(0.9130435 0 0 0.9130435 957.957 66.7847)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Orders_OrdersDB_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 267.31256 4" d="M 704.198 284.037 L 727.40796 292.496 C 750.618 300.954 797.038 317.871 841.081 326.329 C 885.1241 334.787 926.791 334.787 947.624 334.787 L 968.4569 334.787"/>
+                    <g>
+                        <g clip-path="url(#clipPath6)" transform="matrix(0.9130435 0 0 0.9130435 957.957 328.3957)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Payments_PaymentsDB_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 261.35297 4" d="M 713.532 430.612 L 735.186 440.666 C 756.841 450.72 800.149 470.828 842.63696 480.882 C 885.1241 490.936 926.791 490.936 947.624 490.936 L 968.4569 490.936"/>
+                    <g>
+                        <g clip-path="url(#clipPath7)" transform="matrix(0.9130435 0 0 0.9130435 957.957 484.5447)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Orders_Rabbit_0" fill="none" stroke="#73767c" stroke-dasharray="0 4 289.3798 4" d="M 685.216 237.049 L 711.59 221.94502 C 737.9631 206.841 790.71 176.634 837.272 166.785 C 883.834 156.936 924.2101 167.447 944.398 172.703 L 964.58594 177.958"/>
+                    <g>
+                        <g clip-path="url(#clipPath8)" transform="matrix(0.86777353 -0.49695984 0.49695984 0.86777353 680.8695 231.47153)">
+                            <path fill="#73767c" stroke="none" d="M 0 7 L 11.5 14 L 11.5 0 Z"/>
+                        </g>
+                        <g clip-path="url(#clipPath9)" transform="matrix(0.88359886 0.23000325 -0.23000325 0.88359886 956.0346 169.12776)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Catalog_Rabbit_0" fill="none" stroke="#73767c" stroke-dasharray="0 4 243.61569 4" d="M 721.036 160.538 L 741.439 169.526 C 761.8431 178.513 802.65 196.488 843.222 203.899 C 883.795 211.31 924.13196 208.15599 944.301 206.58 L 964.47 205.00299"/>
+                    <g>
+                        <g clip-path="url(#clipPath10)" transform="matrix(0.9151384 0.40313992 -0.40313992 0.9151384 722.9429 153.72888)">
+                            <path fill="#73767c" stroke="none" d="M 0 7 L 11.5 14 L 11.5 0 Z"/>
+                        </g>
+                        <g clip-path="url(#clipPath11)" transform="matrix(0.91026527 -0.07117245 0.07117245 0.91026527 953.5037 199.44965)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Payments_Rabbit_0" fill="none" stroke="#73767c" stroke-dasharray="0 4 307.47595 4" d="M 700.998 362.55698 L 724.74097 348.339 C 748.48505 334.121 795.971 305.686 842.991 282.377 C 890.0121 259.068 936.566 240.887 959.843 231.796 L 983.12006 222.705"/>
+                    <g>
+                        <g clip-path="url(#clipPath12)" transform="matrix(0.857936 -0.51375663 0.51375663 0.857936 696.5437 357.06525)">
+                            <path fill="#73767c" stroke="none" d="M 0 7 L 11.5 14 L 11.5 0 Z"/>
+                        </g>
+                        <g clip-path="url(#clipPath13)" transform="matrix(0.8504805 -0.33216166 0.33216166 0.8504805 971.0143 220.5715)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Eureka_Gateway_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4" d="M 160 171.75 L 177.038 171.75 C 194.07599 171.75 228.152 171.75 261.57 174.231 C 294.987 176.713 327.745 181.675 344.124 184.15599 L 360.50302 186.63802"/>
+                    <g>
+                        <g clip-path="url(#clipPath14)" transform="matrix(0.9027375 0.13679653 -0.13679653 0.9027375 351.07904 178.74567)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                    <path id="merman-L_Config_Gateway_0" fill="none" stroke="#73767c" stroke-dasharray="0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4" d="M 160 266.75 L 177.038 266.75 C 194.07599 266.75 228.152 266.75 261.606 260.487 C 295.059 254.224 327.89 241.698 344.30502 235.43498 L 360.72 229.172"/>
+                    <g>
+                        <g clip-path="url(#clipPath15)" transform="matrix(0.8530609 -0.32547754 0.32547754 0.8530609 348.63144 226.94354)">
+                            <path fill="#73767c" stroke="none" d="M 0 0 L 11.5 7 L 0 14 Z"/>
+                        </g>
+                    </g>
+                </g>
+                <g>
+                    <g transform="matrix(1 0 0 1 262.2287 30.499998)">
+                        <g transform="matrix(1 0 0 1 -22.213068 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 44.426136 0 L 44.426136 21 L 0 21 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 44.426136 0 L 44.426136 21 L 0 21 Z"/>
+                                        <text xml:space="preserve"><tspan x="22.213068" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Sign in</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(1 0 0 1 262.2287 105.42565)">
+                        <g transform="matrix(1 0 0 1 -44.446022 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 88.892044 0 L 88.892044 21 L 0 21 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 88.892044 0 L 88.892044 21 L 0 21 Z"/>
+                                        <text xml:space="preserve"><tspan x="44.446022" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">HTTPS / JWT</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g>
+                        <g/>
+                    </g>
+                    <g>
+                        <g/>
+                    </g>
+                    <g>
+                        <g/>
+                    </g>
+                    <g>
+                        <g/>
+                    </g>
+                    <g>
+                        <g/>
+                    </g>
+                    <g transform="matrix(1 0 0 1 843.4574 146.42564)">
+                        <g transform="matrix(1 0 0 1 -100 -21)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 200 0 L 200 42 L 0 42 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 200 0 L 200 42 L 0 42 Z"/>
+                                        <text xml:space="preserve"><tspan x="100" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Checkout commands and </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="100" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">results</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(1 0 0 1 843.4574 214.46283)">
+                        <g transform="matrix(1 0 0 1 -81.75284 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 163.50568 0 L 163.50568 21 L 0 21 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 163.50568 0 L 163.50568 21 L 0 21 Z"/>
+                                        <text xml:space="preserve"><tspan x="81.75284" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Reserve or release stock</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(1 0 0 1 843.4574 277.25)">
+                        <g transform="matrix(1 0 0 1 -100 -21)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 200 0 L 200 42 L 0 42 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 200 0 L 200 42 L 0 42 Z"/>
+                                        <text xml:space="preserve"><tspan x="100" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Authorize payment and </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="100" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">report outcome</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(1 0 0 1 262.2287 171.75)">
+                        <g transform="matrix(1 0 0 1 -65.724434 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 131.44887 0 L 131.44887 21 L 0 21 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 131.44887 0 L 131.44887 21 L 0 21 Z"/>
+                                        <text xml:space="preserve"><tspan x="65.724434" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Compose discovery</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="matrix(1 0 0 1 262.2287 266.75)">
+                        <g transform="matrix(1 0 0 1 -77.22869 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 154.45738 0 L 154.45738 21 L 0 21 Z"/>
+                                        </g>
+                                        <path fill="#191a1c" stroke="none" d="M 0 0 L 154.45738 0 L 154.45738 21 L 0 21 Z"/>
+                                        <text xml:space="preserve"><tspan x="77.22869" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Compose configuration</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g>
+                    <g id="merman-flowchart-Client-0" transform="matrix(1 0 0 1 84 51)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">API client</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Identity-1" transform="matrix(1 0 0 1 440.45737 30.499998)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Keycloak</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Gateway-3" transform="matrix(1 0 0 1 440.45737 198.75)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -33 L 76 -33 L 76 33 L -76 33 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -21)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Spring Cloud </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Gateway</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Catalog-5" transform="matrix(1 0 0 1 642.4574 125.92565)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -33 L 76 -33 L 76 33 L -76 33 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -21)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Catalog and </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Inventory</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Orders-7" transform="matrix(1 0 0 1 642.4574 261.53717)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Cart and Orders</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-CatalogDB-9" transform="matrix(1 0 0 1 1044.4574 73.17565)">
+                        <g transform="matrix(1 0 0 1 -72 -53.07435)">
+                            <path fill="#2e384b" stroke="#4263a5" d="M 0 13.382899 C 0 20.77407 32.235497 26.765799 72 26.765799 C 111.7645 26.765799 144 20.77407 144 13.382899 C 144 5.991728 111.7645 0 72 0 C 32.235497 0 0 5.991728 0 13.382899 L 0 92.7658 C 0 100.15697 32.235497 106.1487 72 106.1487 C 111.7645 106.1487 144 100.15697 144 92.7658 L 144 13.382899"/>
+                        </g>
+                        <g transform="matrix(1 0 0 1 -60 -11)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Catalog </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">PostgreSQL</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-OrdersDB-11" transform="matrix(1 0 0 1 1044.4574 334.78717)">
+                        <g transform="matrix(1 0 0 1 -72 -53.07435)">
+                            <path fill="#2e384b" stroke="#4263a5" d="M 0 13.382899 C 0 20.77407 32.235497 26.765799 72 26.765799 C 111.7645 26.765799 144 20.77407 144 13.382899 C 144 5.991728 111.7645 0 72 0 C 32.235497 0 0 5.991728 0 13.382899 L 0 92.7658 C 0 100.15697 32.235497 106.1487 72 106.1487 C 111.7645 106.1487 144 100.15697 144 92.7658 L 144 13.382899"/>
+                        </g>
+                        <g transform="matrix(1 0 0 1 -60 -11)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Orders </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">PostgreSQL</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Payments-12" transform="matrix(1 0 0 1 642.4574 397.6115)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -33 L 76 -33 L 76 33 L -76 33 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -21)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Payments </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">simulator</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-PaymentsDB-13" transform="matrix(1 0 0 1 1044.4574 490.93588)">
+                        <g transform="matrix(1 0 0 1 -72 -53.07435)">
+                            <path fill="#2e384b" stroke="#4263a5" d="M 0 13.382899 C 0 20.77407 32.235497 26.765799 72 26.765799 C 111.7645 26.765799 144 20.77407 144 13.382899 C 144 5.991728 111.7645 0 72 0 C 32.235497 0 0 5.991728 0 13.382899 L 0 92.7658 C 0 100.15697 32.235497 106.1487 72 106.1487 C 111.7645 106.1487 144 100.15697 144 92.7658 L 144 13.382899"/>
+                        </g>
+                        <g transform="matrix(1 0 0 1 -60 -11)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 42 L 0 42 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Payments </tspan></tspan></text>
+                                        <text xml:space="preserve"><tspan x="60" y="31.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">PostgreSQL</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Rabbit-15" transform="matrix(1 0 0 1 1044.4574 198.75)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">RabbitMQ</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Eureka-20" transform="matrix(1 0 0 1 84 171.75)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Eureka</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="merman-flowchart-Config-22" transform="matrix(1 0 0 1 84 266.75)">
+                        <path fill="#2e384b" stroke="#4263a5" d="M -76 -22.499998 L 76 -22.499998 L 76 22.499998 L -76 22.499998 Z"/>
+                        <g transform="matrix(1 0 0 1 -60 -10.5)">
+                            <g>
+                                <g>
+                                    <g>
+                                        <g opacity="0">
+                                            <path fill="none" stroke="none" visibility="hidden" d="M 0 0 L 120 0 L 120 21 L 0 21 Z"/>
+                                        </g>
+                                        <text xml:space="preserve"><tspan x="60" y="10.5" text-anchor="middle"><tspan font-family="Inter" font-size="14" dominant-baseline="central" alignment-baseline="central" fill="#d1d3d9" stroke="none">Config Server</tspan></tspan></text>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

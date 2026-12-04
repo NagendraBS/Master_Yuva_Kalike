@@ -1,0 +1,11 @@
+.git
+**/.git
+.idea
+**/.idea
+.mvn-repository
+target
+**/target
+deploy
+scripts
+*.md
+compose.yaml
