@@ -1,0 +1,49 @@
+	Devops 2025
+	
+	1. Introduction to devops (3 hours)
+	what is devops and why its necessary -> day-1
+	sldc -> Day 1
+	Introduction to the Course -V -> Day 1 
+
+	
+	2. Linux
+	Fundamentals of Linux( 10Y + 10V + 10P + 20P + 10V + = 60 hours )
+	Shell scripting 
+	Linux Fundamentals, 2nd Edition
+	Bash Shell Scripting, 2nd Edition 
+	practice on programs 
+
+	
+	3.Version Control( 2Y+ 4V+15P = 21 hours )
+	 git
+	 git hub
+         git lab(Extra)
+
+	4.Build tools(2Y + 5V + 5P = 12 hours )
+	 maven
+	 gradle(Extra)
+	 npm(Extra)
+	 pip(Extra)
+
+	5.Artifactory(1.5V+ 3P = 5 hours)
+	
+	6.CI/CD(3Y + 8V+ 10H = 21 hours )
+	  Jenkins
+	  github action(Extra)
+          
+	7.SonarQube(1.5V + 5P = 6.5 hours)
+
+	8.Basic of Ansible (1.5Y + 10V+ 20P = 32 hours )
+       
+        9.Basics of terraform(2Y + 5P = 7 hours)
+	
+	9.Docker(5Y + 4M +6V + 20P = 35hours)
+
+	10.Kubernetes(9Y +20V + 20P = 49 hours)
+	
+	11.Monitoring tools(2Y + 2V+ 20P = 24 hours)
+
+	Rough Estimate 270 Hours 
+	
+
+	
