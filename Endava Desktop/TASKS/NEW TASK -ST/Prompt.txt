@@ -1,0 +1,97 @@
+I have an Software Patients Pharmacy Business Application (CIGNA, Express scripts and Evernorth ),  Its an Communicating Platform - CORE Part
+
+I want you to Provide the Complete Business Architecture diagram as a Block Arrows Diagram as per the details I gave Below: 
+
+I have The Communication Channels as :
+
+NRX (Neo RX) - (Contains Patients Database)
+Communication Targeting (CT) - (Main Frame and Java Teams)
+Communication Platform (CP)  (JAVA Team)
+Polars Team (PT) 
+Genysis Team (GT)
+
+
+Types OF Communications are  :
+1) Email Based Communications
+2) AOM Based ->  voice Messages, Audio Messags, text Messages.
+3) Drug Order related Communications
+
+Now, If a patient Orders any Drugs/medicates
+
+CT having Multiple Communication Medium in emails like, 
+
+1) Order Received - OR
+2) Orders Updated  -OU
+3) Order Shipped (Handled By CT Java Team)  - OS
+
+Durgs Ordering Related Messages,
+4) Credit card Expiry Reminders Messages  (Less Business Impact) 
+5) Credit Card failure Messages  (More Business Impact)
+
+Notifications
+
+6) Auto Fill Notification (for specific Durgs)
+7) Auto Fill Consent Notification ( Required Notify to patient, -- 7 days, 10 days , Mandatory requirement)
+
+
+Now ,   
+
+a) The Whole Communications data contains(Patient Details, address, member Id, Order ID, Mobile Number, Email ID etc,...)
+ will be Provided to CT team from the NRX Team .
+
+b)CT Team Wil be Having The 7 details Of a Patient like,
+    Patient Id
+    Patient Name
+    Mobile Number
+    Email ID
+    address
+    Drug Order Status()
+
+c) If a Message is Need to be communicated via Mediums to patients /Customer Mobiles, we have to pass through the team CP and Polars team,
+finally Genysis team will Dispatch The Actual Message to The patient or Customer (Ex : "Hi Patient Name,  you Order is booked") - the Actual Message
+
+d) CP  - Communication Platform Overview
+Evernorth, through its pharmacy benefit services brand Express Scripts, delivers coordinated customer communications 
+designed to support safe, affordable, and convenient access to medications. These communications focus heavily 
+on promoting mail-order pharmacy services, medication adherence, cost transparency, and proactive health engagement 
+across digital and traditional channels.​
+
+Business Outcomes / Highlights :
+
+Member Engagement & Experience:-    Personalized, multi-channel communications improve clarity, satisfaction, and timely member action.
+Mail-Order Pharmacy Adoption:-    Targeted education and reminders increase enrollment and sustained use of home delivery services.
+Medication Adherence & Health Outcomes:-    Proactive refill and adherence messaging reduces therapy gaps and supports better health outcomes.
+Cost Management & Operational Efficiency:-    Digital-first communications lower service costs, reduce call volume, and streamline operations.
+Scalability Across Populations:-     configurable platform delivers consistent, compliant communications at scale for millions of members.
+
+Basically The CP Team is Going to Segregate The Communications to be Snet to the Patients/ Customer weather it will be  
+Email Communications
+AOM based Communications Like that.
+
+e) say for Example,  any Pateint Email Has Been updated Today then the CP Team Will connect to Polars Team and 
+get the updated email/ details of the Patient, Basically Polar Team Will provide the patients latest updated details.
+
+Generally, for getting the Changed Deatils of patient like (ex : 7 details Of a Patient) , We are Having A Scheduler Batch Running on the 
+Specific Time for Example Every day Evening 6PM So that for The Next day morning all the ( details Of a Patient - any ) will be updated ,
+and available for the CP Use as usual.
+
+if we have to send a message to the Patient at 6.30 PM and Patient / Customer  updated his details around 6.05 PM, Then Genysis Team,
+cant able to wait to Batch Run for Next Day evening , to get the Updated Deatils for The Speicifi Pateint, whose Message need to be Dispatched 
+at the same day 6.30 PM, CP Will Take the Latest Updated Data from the  Polars Team LOOK UP and Proceed further with the Genysis Team Proces.
+
+
+
+Java CT team  :  OS Communications handling
+
+Mainframe Will Send some  .txt file  --> From MQ,  CT Java Team Converts the file to JSON Format and send the file to the  CP team for The 
+processing.
+
+
+
+
+Consider all the Explanations and Provide the Well Organized Architectural Block Diagram with Professional good Explanations.
+
+
+
+
+
