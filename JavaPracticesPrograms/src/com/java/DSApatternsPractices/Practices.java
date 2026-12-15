@@ -1,4 +1,4 @@
-package com.java.patternsPractices;
+package com.java.DSApatternsPractices;
 
 public class Practices {
 
@@ -7,7 +7,7 @@ public class Practices {
 		pattern(8);
 	}
 
-	static void pattern(int n) {
+	private static void pattern(int n) {
 
 		for (int i = 0; i < n; i++) {
 			

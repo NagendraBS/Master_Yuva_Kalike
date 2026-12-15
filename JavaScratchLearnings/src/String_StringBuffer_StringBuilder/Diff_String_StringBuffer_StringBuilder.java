@@ -20,7 +20,8 @@ public class Diff_String_StringBuffer_StringBuilder {
 	// Method 3
     // Concatenates to StringBuffer
 	 public static void concat3(StringBuffer s3) {
-		 s3.append("forGeeks");
+
+        s3.append("forGeeks");
 	 }
 	 
 	
